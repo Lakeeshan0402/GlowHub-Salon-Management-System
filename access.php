@@ -134,9 +134,9 @@ body {
 .right img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* පින්තූරය ඉරෙන්නේ නැතුව frame එකට fit වෙයි */
+    object-fit: cover;
     display: block;
-    filter: none; /* පින්තූරයේ පාට වෙනස් කරන කිසිම effect එකක් නැති කරයි */
+    filter: none;
     -webkit-filter: none;
 }
 
