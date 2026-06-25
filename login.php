@@ -29,17 +29,11 @@ function togglePassword(){
 
 }
 </script>
-
 </head>
-
 <body class="auth-body">
-
 <div class="left-panel">
-
 <div class="auth-container">
-
 <div class="logo-box login-logo-box">
-
 <div class="crown">♕</div>
 
 <div class="logo-text">
@@ -50,7 +44,6 @@ function togglePassword(){
 </div>
 
 <h2 class="auth-title">GlowHub</h2>
-
 <p class="logo-tagline">
 BEAUTY & BEYOND
 </p>
@@ -62,99 +55,34 @@ Create an account or log in to book and manage your appointments
 <form action="login_process.php" method="POST" autocomplete="off">
 
 <div class="form-group">
-
-<input
-type="email"
-name="email"
-placeholder="Email Address"
-required>
-
+<input type="email" name="email" placeholder="Email Address" required>
 </div>
 
 <div class="password-box">
-
-<input
-type="password"
-id="password"
-name="password"
-placeholder="Password"
-required>
-
-<span
-class="eye-icon"
-onclick="togglePassword()">
-
-👁
-
-</span>
-
+<input type="password" id="password" name="password" placeholder="Password" required>
+<span class="eye-icon" onclick="togglePassword()"> 👁 </span>
 </div>
 
 <div class="forgot-box">
-
-<a href="forgot-password.php">
-
-Forgot Password?
-
-</a>
-
+<a href="forgot-password.php">Forgot Password?</a>
 </div>
 
-<button
-type="submit"
-class="auth-btn">
-
-Continue
-
-</button>
-
+<button type="submit" class="auth-btn">Continue</button>
 </form>
 
-<p class="login-note">
-Secure login powered by GlowHub
-</p>
-
-<p class="auth-link">
-
-Don't have an account?
-
-<a href="register.php">
-
-Create Account
-
-</a>
-
-</p>
-
-<p class="auth-link">
-
-Have a business account?
-
-<a href="admin/login.php">
-
-Go to GlowHub for professionals
-
-</a>
-
-</p>
+<p class="login-note">Secure login powered by GlowHub</p>
+<p class="auth-link">Don't have an account?<a href="register.php">Create Account</a></p>
+<p class="auth-link">Have a business account?<a href="admin/login.php">Go to GlowHub for professionals</a></p>
 
 </div>
 
 </div>
 
 <div class="right-panel">
-
 <div class="right-content">
+<h2>Beauty & Beyond</h2>
 
-<h2>
-Beauty & Beyond
-</h2>
-
-<p>
-Discover premium salons,
-luxury treatments and
-book appointments easily.
-</p>
+<p>Discover premium salons,luxury treatments and book appointments easily.</p>
 
 </div>
 
